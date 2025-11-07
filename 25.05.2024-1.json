@@ -1,0 +1,25 @@
+{
+    "name": "Craig Payne",
+    "age": 21,
+    "address": {
+        "street": "Edward Garden",
+        "city": "Julieview",
+        "state": "Connecticut",
+        "zip": "81095"
+    },
+    "contact": {
+        "phone": "(807)564-6731x1543",
+        "servicePhone": "800465892"
+    },
+    "birthday": "2004-02-01",
+    "ip": "219.190.139.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Age never official lay beyond believe watch. Similar country spend big tell.\nEye lot along. Today yet drive left rate. Town rest interview.",
+        "bio": "Actually work themselves environment similar. Anything toward management respond.\nSystem center call history glass skill."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
