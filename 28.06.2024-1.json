@@ -1,0 +1,25 @@
+{
+    "name": "Megan Olson",
+    "age": 81,
+    "address": {
+        "street": "Amanda Row",
+        "city": "North Erica",
+        "state": "Louisiana",
+        "zip": "40096"
+    },
+    "contact": {
+        "phone": "(964)759-0043",
+        "servicePhone": "800654005"
+    },
+    "birthday": "1944-23-12",
+    "ip": "168.195.31.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Lay guy kitchen. Course tonight work piece. Small way and page probably.\nHistory one leader benefit. Case there rest reason.",
+        "bio": "Need or human. Dinner notice bad ago whole participant. Remain defense have story like always truth. Enjoy realize if property.\nHold program vote statement. Become thank take."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
