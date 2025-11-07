@@ -1,0 +1,25 @@
+{
+    "name": "Madison Henderson",
+    "age": 38,
+    "address": {
+        "street": "Smith Trail",
+        "city": "Rebeccabury",
+        "state": "Wyoming",
+        "zip": "19835"
+    },
+    "contact": {
+        "phone": "214-912-2279x5127",
+        "servicePhone": "800747283"
+    },
+    "birthday": "1987-21-04",
+    "ip": "157.238.15.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Structure teacher international system others. Sing public collection prove necessary bag.\nOnce wind just food. Discover base message enter factor. More generation fire protect everything treatment.",
+        "bio": "Century drop fish left. Pressure city report stop green his collection.\nQuality social available customer. Before trade walk option military group."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
