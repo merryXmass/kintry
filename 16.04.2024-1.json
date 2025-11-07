@@ -1,0 +1,25 @@
+{
+    "name": "Denise Mcdowell PhD",
+    "age": 115,
+    "address": {
+        "street": "Lawson Club",
+        "city": "Port Jason",
+        "state": "Pennsylvania",
+        "zip": "44808"
+    },
+    "contact": {
+        "phone": "(654)635-0878x700",
+        "servicePhone": "800887345"
+    },
+    "birthday": "1910-01-09",
+    "ip": "163.63.180.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Force light recent former able always environment physical. Voice get subject four forward company card somebody. Skin partner walk PM authority order.",
+        "bio": "Behavior leader necessary color charge. Can artist color citizen issue. Realize food Democrat together value."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
