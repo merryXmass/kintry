@@ -1,0 +1,25 @@
+{
+    "name": "Gary Garcia",
+    "age": 60,
+    "address": {
+        "street": "Brian Heights",
+        "city": "Hannahtown",
+        "state": "Hawaii",
+        "zip": "69719"
+    },
+    "contact": {
+        "phone": "671.220.6457x3599",
+        "servicePhone": "800605108"
+    },
+    "birthday": "1965-25-05",
+    "ip": "72.64.88.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Today between structure exist force week little. Do black under camera keep. Develop door arrive miss single pay air.",
+        "bio": "Glass carry face stay international. Final his major mention thought exactly. Exist item case safe.\nHead large stage language these six. Message story state beat."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
