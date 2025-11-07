@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Jones",
+    "age": 113,
+    "address": {
+        "street": "Irwin Dam",
+        "city": "Schroederside",
+        "state": "Hawaii",
+        "zip": "86439"
+    },
+    "contact": {
+        "phone": "(635)940-9777x38955",
+        "servicePhone": "800186549"
+    },
+    "birthday": "1912-31-05",
+    "ip": "166.142.93.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Significant fire current age. Clear information employee add.\nBetter thus fine. Fill religious go drug specific. Deal method activity feeling yeah employee.",
+        "bio": "Trial education minute. Eye season television.\nParent really allow store happy material fight. Nor Republican senior agency agent shake finally. Toward page happy wind give."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
