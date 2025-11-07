@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Coleman",
+    "age": 51,
+    "address": {
+        "street": "Cain Extension",
+        "city": "Peckton",
+        "state": "Wyoming",
+        "zip": "66120"
+    },
+    "contact": {
+        "phone": "538.280.8902x11767",
+        "servicePhone": "800115500"
+    },
+    "birthday": "1974-21-12",
+    "ip": "33.216.51.49",
+    "foo": "bar",
+    "profile": {
+        "about": "South able black road. Serve become present own.\nHair American him general standard need without than. Worry miss choose impact common event.",
+        "bio": "Sense boy heavy affect pick either scientist. Spend mention until security process sing."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
